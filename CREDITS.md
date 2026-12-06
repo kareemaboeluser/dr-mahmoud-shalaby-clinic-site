@@ -1,10 +1,11 @@
 # Credits — demo build 8 (Dr. Mahmoud Shalaby Dental Clinic, Tanta)
 
 ## Assets
-- `assets/station-*.jpg` — Tanta railway station square, photograph by Faris knight,
-  Wikimedia Commons, CC BY-SA 4.0. Cropped to 4:5, otherwise unretouched. Used as a
-  wayfinding plate (the clinic's address is "in front of the station"), not as a picture of
-  the clinic. Source: https://commons.wikimedia.org/wiki/File:Tanta_Railway_Station.jpg
+- `assets/tanta-1928-*.jpg` — sheet 2 of the Survey of Egypt town map of Tanta, 1:5,000,
+  published 1928. Public domain. Cropped to 4:5 on the town centre, otherwise unretouched.
+  Used as a place plate: the railway station and Shari' el Mudiriya (the street in the
+  clinic's address) are both on it. It is not a picture of the clinic.
+  Source: https://commons.wikimedia.org/wiki/File:Tanta_Egypt_1928.jpg
 
 ## Typefaces
 - Alexandria (SIL OFL 1.1), Almarai (SIL OFL 1.1).
