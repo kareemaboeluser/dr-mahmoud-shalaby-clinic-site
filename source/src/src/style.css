@@ -57,7 +57,7 @@
 .t-serv{padding-bottom:clamp(36px,5vw,64px)}
 .t-slist{margin-top:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
 .t-slist li{border-bottom:1px solid var(--line2);padding-block:11px;font-size:clamp(16px,1.6vw,19px);font-weight:700;line-height:1.5}
-.t-slist .t-scall{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:0;font-weight:400;font-size:13px;color:var(--mut)}
+.t-slist .t-scall{grid-column:1 / -1;display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:0;border-top:1px solid var(--line);padding-block:14px 0;font-weight:400;font-size:13px;color:var(--mut)}
 .t-scall a{font-weight:700;color:var(--ink);direction:ltr}
 
 /* fear band */
